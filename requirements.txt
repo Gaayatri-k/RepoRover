@@ -1,8 +1,9 @@
-pip install streamlit
-pip install langchain
-pip install langchain-groq
-pip install langchain-community
-pip install langchain-huggingface
-pip install sentence-transformers
-pip install faiss-cpu
-pip install python-dotenv
+streamlit
+langchain
+langchain-groq
+langchain-community
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+python-dotenv
+torch
